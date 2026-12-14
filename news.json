@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "reviewed": {
+    "de": "Stand 14. Dezember 2026",
+    "en": "Updated 14 December 2026",
+    "fr": "Mise à jour le 14 décembre 2026",
+    "it": "Aggiornato al 14 dicembre 2026",
+    "es": "Actualizado el 14 de diciembre de 2026",
+    "pt": "Atualizado a 14 de dezembro de 2026",
+    "el": "Ενημέρωση 14 Δεκεμβρίου 2026"
+  },
+  "countries": {
+    "DE": [
+      "de.reporting",
+      "de.rpPlanting",
+      "eu.labelling"
+    ],
+    "AT": [
+      "at.wineLaw",
+      "eu.labelling"
+    ],
+    "CH": [
+      "ch.records",
+      "ch.grubbing"
+    ],
+    "FR": [
+      "fr.grubbing",
+      "fr.replanting",
+      "eu.labelling"
+    ],
+    "IT": [
+      "it.planting",
+      "eu.labelling"
+    ],
+    "ES": [
+      "es.cava",
+      "eu.labelling"
+    ],
+    "PT": [
+      "pt.enrichment",
+      "eu.labelling"
+    ],
+    "LU": [
+      "eu.labelling"
+    ],
+    "GR": [
+      "gr.planting",
+      "eu.labelling"
+    ]
+  },
+  "entries": {
+    "de.reporting": {
+      "translations": {
+        "de": {
+          "title": "Meldepflichten und Register",
+          "body": "Ab 1. Juli 2027 gelten die neuen Vorschriften zur Erzeugungs-, Bestands- und Erntemeldung nach §§ 21–23 WeinÜV. Die Buch- und Registerführung nach den bisherigen Vorschriften ist bis einschließlich 31. August 2027 zulässig."
+        },
+        "en": {
+          "title": "Reporting and record-keeping",
+          "body": "From 1 July 2027, sections 21–23 of the Wine Monitoring Ordinance govern production, stock and harvest declarations. Records and registers may follow the previous rules through 31 August 2027."
+        },
+        "fr": {
+          "title": "Déclarations et registres",
+          "body": "À partir du 1er juillet 2027, les articles 21 à 23 de la WeinÜV régissent les déclarations de production, de stocks et de récolte. La tenue des livres et des registres selon les anciennes dispositions reste autorisée jusqu’au 31 août 2027 inclus."
+        },
+        "it": {
+          "title": "Dichiarazioni e registri",
+          "body": "Dal 1º luglio 2027 si applicano gli articoli 21–23 della WeinÜV alle dichiarazioni di produzione, giacenza e vendemmia. Fino al 31 agosto 2027 incluso, libri e registri possono essere tenuti secondo le disposizioni precedenti."
+        },
+        "es": {
+          "title": "Declaraciones y registros",
+          "body": "A partir del 1 de julio de 2027 se aplican los artículos 21 a 23 de la WeinÜV sobre declaraciones de producción, existencias y cosecha. Los libros y registros pueden seguir llevándose según las normas anteriores hasta el 31 de agosto de 2027 inclusive."
+        },
+        "pt": {
+          "title": "Declarações e registos",
+          "body": "A partir de 1 de julho de 2027 aplicam-se os artigos 21.º a 23.º da WeinÜV às declarações de produção, existências e colheita. Os livros e registos podem ser mantidos segundo as regras anteriores até 31 de agosto de 2027, inclusive."
+        },
+        "el": {
+          "title": "Δηλώσεις και μητρώα",
+          "body": "Από την 1η Ιουλίου 2027 εφαρμόζονται τα άρθρα 21–23 της WeinÜV για τις δηλώσεις παραγωγής, αποθεμάτων και συγκομιδής. Τα βιβλία και τα μητρώα επιτρέπεται να τηρούνται με τους προηγούμενους κανόνες έως και τις 31 Αυγούστου 2027."
+        }
+      },
+      "sources": [
+        {
+          "label": "WeinÜV · §§ 21–23, 31",
+          "url": "https://www.gesetze-im-internet.de/wein_v_2026/BJNR0F30B0026.html"
+        }
+      ]
+    },
+    "de.rpPlanting": {
+      "translations": {
+        "de": {
+          "title": "Rheinland-Pfalz · Neuanpflanzungen",
+          "body": "Ab 1. Januar 2027 setzt Rheinland-Pfalz die verfügbare Fläche für Neuanpflanzungen für 2027 bis 2029 auf 0 ha pro Jahr. Das gilt für die in Anlage 2 genannten Anbau- und Landweingebiete sowie für Wein ohne geografische Angabe."
+        },
+        "en": {
+          "title": "Rhineland-Palatinate · New plantings",
+          "body": "From 1 January 2027, Rhineland-Palatinate sets the area available for new vine plantings at 0 ha per year for 2027 to 2029. This applies to the wine-growing areas listed in Annex 2 and to wine without a geographical indication."
+        },
+        "fr": {
+          "title": "Rhénanie-Palatinat · Nouvelles plantations",
+          "body": "À partir du 1er janvier 2027, la Rhénanie-Palatinat fixe à 0 ha par an la superficie disponible pour les nouvelles plantations de 2027 à 2029. Cette mesure s’applique aux zones viticoles de l’annexe 2 et aux vins sans indication géographique."
+        },
+        "it": {
+          "title": "Renania-Palatinato · Nuovi impianti",
+          "body": "Dal 1º gennaio 2027 la Renania-Palatinato fissa a 0 ha all’anno la superficie disponibile per i nuovi impianti dal 2027 al 2029. Il limite si applica alle zone viticole dell’allegato 2 e ai vini senza indicazione geografica."
+        },
+        "es": {
+          "title": "Renania-Palatinado · Nuevas plantaciones",
+          "body": "Desde el 1 de enero de 2027, Renania-Palatinado fija en 0 ha al año la superficie disponible para nuevas plantaciones entre 2027 y 2029. El límite se aplica a las zonas vitícolas del anexo 2 y a los vinos sin indicación geográfica."
+        },
+        "pt": {
+          "title": "Renânia-Palatinado · Novas plantações",
+          "body": "A partir de 1 de janeiro de 2027, a Renânia-Palatinado fixa em 0 ha por ano a área disponível para novas plantações entre 2027 e 2029. A medida abrange as zonas vitícolas do anexo 2 e os vinhos sem indicação geográfica."
+        },
+        "el": {
+          "title": "Ρηνανία-Παλατινάτο · Νέες φυτεύσεις",
+          "body": "Από την 1η Ιανουαρίου 2027, η Ρηνανία-Παλατινάτο ορίζει τη διαθέσιμη έκταση για νέες φυτεύσεις σε 0 εκτάρια ετησίως από το 2027 έως το 2029. Η ρύθμιση αφορά τις αμπελουργικές ζώνες του παραρτήματος 2 και τους οίνους χωρίς γεωγραφική ένδειξη."
+        }
+      },
+      "sources": [
+        {
+          "label": "GVBl. Rheinland-Pfalz · 7/2026",
+          "url": "https://gvbl.rlp.de/fileadmin/gvbl/2026/GVBl.Nr._7_vom_29.04.2026.pdf#page=2"
+        }
+      ]
+    },
+    "at.wineLaw": {
+      "translations": {
+        "de": {
+          "title": "Rebsorten und Wiederbepflanzung",
+          "body": "Die Weinrecht-Sammelverordnung 2026 legt fest, welche Rebsorten für Wein ohne geschützte Herkunft mit Rebsorten- oder Jahrgangsangabe verwendet werden dürfen. Bis einschließlich der Ernte 2028 dürfen unter den gesetzlichen Voraussetzungen weitere Sorten verwendet werden. Anträge auf Wiederbepflanzung sind bis zum Ende des fünften Weinwirtschaftsjahres nach dem Rodungsjahr möglich, sofern das Landesrecht keine andere Frist vorgibt."
+        },
+        "en": {
+          "title": "Grape varieties and replanting",
+          "body": "The 2026 wine regulations specify which grape varieties may be used for wine bearing a grape variety or vintage indication without a protected origin. A transitional rule permits further varieties through the 2028 harvest subject to statutory conditions. Replanting applications may be made until the end of the fifth wine year after the year of grubbing-up, subject to different deadlines under provincial law."
+        },
+        "fr": {
+          "title": "Cépages et replantation",
+          "body": "Le règlement vitivinicole de 2026 fixe les cépages autorisés pour les vins sans origine protégée qui portent une indication de cépage ou de millésime. Une mesure transitoire permet d’utiliser d’autres cépages jusqu’à la récolte 2028 incluse, sous réserve des conditions légales. Sauf délai différent prévu par le Land, les demandes de replantation peuvent être déposées jusqu’à la fin de la cinquième campagne viticole suivant l’année de l’arrachage."
+        },
+        "it": {
+          "title": "Vitigni e reimpianto",
+          "body": "Il regolamento vitivinicolo del 2026 stabilisce quali vitigni possono essere utilizzati per i vini senza origine protetta con indicazione del vitigno o dell’annata. Una disposizione transitoria consente l’uso di ulteriori vitigni fino alla vendemmia 2028 inclusa, alle condizioni di legge. Le domande di reimpianto possono essere presentate fino alla fine della quinta campagna vitivinicola dopo l’anno dell’estirpazione, salvo termini diversi previsti dal Land."
+        },
+        "es": {
+          "title": "Variedades de vid y replantación",
+          "body": "El reglamento vitivinícola de 2026 establece las variedades permitidas para los vinos sin origen protegido que indiquen la variedad o la añada. Un régimen transitorio permite utilizar otras variedades hasta la cosecha de 2028 inclusive si se cumplen las condiciones legales. Las solicitudes de replantación pueden presentarse hasta el final de la quinta campaña vitícola posterior al año del arranque, salvo que el estado federado fije otro plazo."
+        },
+        "pt": {
+          "title": "Castas e replantação",
+          "body": "O regulamento vitivinícola de 2026 estabelece as castas autorizadas para vinhos sem origem protegida que indiquem a casta ou o ano de colheita. Um regime transitório permite outras castas até à vindima de 2028, inclusive, desde que sejam cumpridas as condições legais. Os pedidos de replantação podem ser apresentados até ao fim da quinta campanha vitivinícola após o ano do arranque, salvo prazo diferente previsto pelo estado federado."
+        },
+        "el": {
+          "title": "Ποικιλίες αμπέλου και αναφύτευση",
+          "body": "Ο αμπελοοινικός κανονισμός του 2026 ορίζει τις ποικιλίες που επιτρέπονται για οίνους χωρίς προστατευόμενη προέλευση με ένδειξη ποικιλίας ή εσοδείας. Μεταβατική διάταξη επιτρέπει επιπλέον ποικιλίες έως και τη συγκομιδή του 2028, υπό τις νόμιμες προϋποθέσεις. Οι αιτήσεις αναφύτευσης υποβάλλονται έως το τέλος της πέμπτης αμπελοοινικής περιόδου μετά το έτος εκρίζωσης, εκτός αν το κρατίδιο ορίζει διαφορετική προθεσμία."
+        }
+      },
+      "sources": [
+        {
+          "label": "RIS · BGBl. II Nr. 363/2026",
+          "url": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/363"
+        }
+      ]
+    },
+    "ch.records": {
+      "translations": {
+        "de": {
+          "title": "Gekürzte Sortenkarte",
+          "body": "Ab 1. Januar 2027 dürfen Betriebe nach Art. 35 Abs. 3 der Weinverordnung eine gekürzte Sortenkarte führen. Sie erfassen weiterhin unter anderem Ein- und Ausgänge, Mengen nach Jahrgang und Sorte, behandlungsbedingte Volumenänderungen und Verluste. Flaschenverkäufe dürfen je Produkt jährlich zusammengefasst gebucht werden."
+        },
+        "en": {
+          "title": "Simplified cellar records",
+          "body": "From 1 January 2027, businesses covered by Article 35(3) of the Wine Ordinance may keep simplified cellar records. They still record entries and removals, quantities by vintage and variety, volume changes due to treatment, and losses. Bottle sales may be entered annually as one total per product."
+        },
+        "fr": {
+          "title": "Registre de cave simplifié",
+          "body": "Dès le 1er janvier 2027, les entreprises visées à l’art. 35, al. 3, de l’ordonnance sur le vin peuvent tenir un registre de cave simplifié. Elles consignent notamment les entrées et sorties, les quantités par millésime et cépage, les variations de volume liées aux traitements et les pertes. Les ventes de bouteilles peuvent faire l’objet d’une écriture annuelle par produit."
+        },
+        "it": {
+          "title": "Registro di cantina semplificato",
+          "body": "Dal 1º gennaio 2027 le aziende di cui all’articolo 35, paragrafo 3, dell’ordinanza sul vino possono tenere un registro di cantina semplificato. Registrano fra l’altro entrate e uscite, quantità per annata e vitigno, variazioni di volume dovute ai trattamenti e perdite. Le vendite di bottiglie possono essere sommate in un’unica registrazione annuale per prodotto."
+        },
+        "es": {
+          "title": "Registro de bodega simplificado",
+          "body": "Desde el 1 de enero de 2027, las empresas contempladas en el artículo 35, apartado 3, de la ordenanza del vino pueden llevar un registro de bodega simplificado. Siguen registrándose, entre otros datos, las entradas y salidas, las cantidades por añada y variedad, los cambios de volumen debidos a tratamientos y las pérdidas. Las ventas de botellas pueden agruparse en un asiento anual por producto."
+        },
+        "pt": {
+          "title": "Registo de adega simplificado",
+          "body": "A partir de 1 de janeiro de 2027, as empresas abrangidas pelo artigo 35.º, n.º 3, da ordenança do vinho podem manter um registo de adega simplificado. Continuam a registar, entre outros dados, entradas e saídas, quantidades por ano de colheita e casta, alterações de volume por tratamento e perdas. As vendas de garrafas podem ser agrupadas num registo anual por produto."
+        },
+        "el": {
+          "title": "Απλουστευμένο βιβλίο οινοποιείου",
+          "body": "Από την 1η Ιανουαρίου 2027, οι επιχειρήσεις του άρθρου 35 παράγραφος 3 του κανονισμού για τον οίνο μπορούν να τηρούν απλουστευμένο βιβλίο οινοποιείου. Εξακολουθούν να καταγράφουν, μεταξύ άλλων, τις εισόδους και εξόδους, τις ποσότητες ανά εσοδεία και ποικιλία, τις μεταβολές όγκου λόγω επεξεργασίας και τις απώλειες. Οι πωλήσεις φιαλών μπορούν να καταχωρίζονται συγκεντρωτικά ανά προϊόν κάθε έτος."
+        }
+      },
+      "sources": [
+        {
+          "label": "Fedlex · AS 2026 634",
+          "url": "https://www.fedlex.admin.ch/eli/oc/2026/634/de"
+        }
+      ]
+    },
+    "ch.grubbing": {
+      "translations": {
+        "de": {
+          "title": "Förderung für freiwillige Rodung",
+          "body": "Die Bundesförderung für die freiwillige Rodung von Reben läuft bis Ende 2027. Voraussetzung ist, dass auf der Fläche zehn Jahre lang keine neuen Reben gepflanzt werden."
+        },
+        "en": {
+          "title": "Support for voluntary grubbing-up",
+          "body": "Federal support for voluntary vine grubbing-up runs through the end of 2027. The land must remain free of newly planted vines for ten years."
+        },
+        "fr": {
+          "title": "Aide à l’arrachage volontaire",
+          "body": "L’aide fédérale à l’arrachage volontaire des vignes court jusqu’à la fin de 2027. Elle est réservée aux surfaces sur lesquelles aucune nouvelle vigne n’est plantée pendant dix ans."
+        },
+        "it": {
+          "title": "Aiuto all’estirpazione volontaria",
+          "body": "L’aiuto federale per l’estirpazione volontaria delle viti termina alla fine del 2027. Sulla superficie interessata non si possono impiantare nuove viti per dieci anni."
+        },
+        "es": {
+          "title": "Ayuda al arranque voluntario",
+          "body": "La ayuda federal al arranque voluntario de viñas se mantiene hasta finales de 2027. Está condicionada a que no se planten nuevas vides en la superficie durante diez años."
+        },
+        "pt": {
+          "title": "Apoio ao arranque voluntário",
+          "body": "O apoio federal ao arranque voluntário de vinhas vigora até ao fim de 2027. A condição é que não sejam plantadas novas videiras na área durante dez anos."
+        },
+        "el": {
+          "title": "Ενίσχυση για εθελοντική εκρίζωση",
+          "body": "Η ομοσπονδιακή ενίσχυση για την εθελοντική εκρίζωση αμπέλων ισχύει έως το τέλος του 2027. Προϋπόθεση είναι να μη φυτευτούν νέα αμπέλια στην ίδια έκταση για δέκα έτη."
+        }
+      },
+      "sources": [
+        {
+          "label": "BLW · 25.02.2026",
+          "url": "https://www.blw.admin.ch/de/newnsb/omBek-dNk5xw237oy5iOJ"
+        }
+      ]
+    },
+    "fr.grubbing": {
+      "translations": {
+        "de": {
+          "title": "Fristen für geförderte Rodungen",
+          "body": "Bei bereits bewilligten Anträgen auf Förderung der dauerhaften Rodung müssen die Arbeiten binnen eines Monats nach Abschluss und spätestens am 30. April 2027 über PARCEL gemeldet werden. Zahlungsanträge sind bis zum 30. Juni 2027 um 12 Uhr einzureichen."
+        },
+        "en": {
+          "title": "Deadlines for subsidised grubbing-up",
+          "body": "For approved permanent grubbing-up aid, operators must declare the work via PARCEL within one month of completion and by 30 April 2027 at the latest. Payment claims are due by noon on 30 June 2027."
+        },
+        "fr": {
+          "title": "Délais de l’aide à l’arrachage",
+          "body": "Pour les dossiers d’aide à l’arrachage définitif déjà approuvés, les travaux doivent être déclarés dans PARCEL dans le mois suivant leur réalisation et au plus tard le 30 avril 2027. La demande de paiement doit être déposée avant la clôture du 30 juin 2027 à midi."
+        },
+        "it": {
+          "title": "Scadenze per l’estirpazione sovvenzionata",
+          "body": "Per le domande di aiuto all’estirpazione definitiva già approvate, i lavori devono essere dichiarati in PARCEL entro un mese dalla conclusione e comunque entro il 30 aprile 2027. La domanda di pagamento va presentata entro le ore 12 del 30 giugno 2027."
+        },
+        "es": {
+          "title": "Plazos para el arranque subvencionado",
+          "body": "En las solicitudes de ayuda al arranque definitivo ya aprobadas, los trabajos deben declararse en PARCEL en el plazo de un mes desde su finalización y, como máximo, el 30 de abril de 2027. La solicitud de pago debe presentarse antes del cierre del 30 de junio de 2027 a las 12:00."
+        },
+        "pt": {
+          "title": "Prazos do arranque apoiado",
+          "body": "Para pedidos de apoio ao arranque definitivo já aprovados, os trabalhos devem ser declarados no PARCEL no prazo de um mês após a conclusão e até 30 de abril de 2027. O pedido de pagamento deve ser apresentado até às 12 horas de 30 de junho de 2027."
+        },
+        "el": {
+          "title": "Προθεσμίες για την επιδοτούμενη εκρίζωση",
+          "body": "Για τις ήδη εγκεκριμένες αιτήσεις ενίσχυσης οριστικής εκρίζωσης, οι εργασίες δηλώνονται στο PARCEL εντός ενός μήνα από την ολοκλήρωσή τους και το αργότερο έως τις 30 Απριλίου 2027. Η αίτηση πληρωμής υποβάλλεται έως τις 12.00 στις 30 Ιουνίου 2027."
+        }
+      },
+      "sources": [
+        {
+          "label": "FranceAgriMer · INTV-GPASV-2026-85",
+          "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a7c27339-d5ad-49a6-a946-f1d56796c31d/telechargement"
+        }
+      ]
+    },
+    "fr.replanting": {
+      "translations": {
+        "de": {
+          "title": "Wiederbepflanzung in bestimmten Anbaugebieten",
+          "body": "Für Anträge bis einschließlich 31. Juli 2027 gilt in den ausgewiesenen Gebieten: Bei der Wiederbepflanzung für eine geschützte Ursprungsbezeichnung oder geografische Angabe muss die gerodete Fläche im selben geografischen Gebiet liegen. Für die Wiederbepflanzung gilt dasselbe Lastenheft wie für die gerodete Fläche."
+        },
+        "en": {
+          "title": "Replanting in designated wine-growing areas",
+          "body": "For applications made through 31 July 2027, replanting for a protected designation of origin or geographical indication in a restricted zone requires grubbing-up within the same geographical area. The same product specification applies to the replanted and grubbed-up areas."
+        },
+        "fr": {
+          "title": "Replantation dans certaines zones viticoles",
+          "body": "Pour les demandes déposées jusqu’au 31 juillet 2027 inclus en zone de restriction, une replantation destinée à une AOP ou IGP suppose un arrachage dans la même aire géographique. La replantation doit respecter le même cahier des charges que la superficie arrachée."
+        },
+        "it": {
+          "title": "Reimpianto in determinate zone viticole",
+          "body": "Per le domande presentate entro il 31 luglio 2027 nelle zone soggette a restrizioni, il reimpianto destinato a una DOP o IGP richiede l’estirpazione nella stessa area geografica. Al reimpianto si applica lo stesso disciplinare della superficie estirpata."
+        },
+        "es": {
+          "title": "Replantación en determinadas zonas vitícolas",
+          "body": "Para las solicitudes presentadas hasta el 31 de julio de 2027 inclusive en zonas restringidas, la replantación destinada a una DOP o IGP exige que el arranque se haya efectuado en la misma zona geográfica. La replantación debe respetar el mismo pliego de condiciones que la superficie arrancada."
+        },
+        "pt": {
+          "title": "Replantação em determinadas zonas vitícolas",
+          "body": "Nos pedidos apresentados até 31 de julho de 2027, inclusive, em zonas sujeitas a restrições, a replantação para uma DOP ou IGP exige que o arranque tenha ocorrido na mesma área geográfica. A replantação deve respeitar o mesmo caderno de especificações da área arrancada."
+        },
+        "el": {
+          "title": "Αναφύτευση σε ορισμένες αμπελουργικές ζώνες",
+          "body": "Για αιτήσεις έως και τις 31 Ιουλίου 2027 στις ζώνες με περιορισμούς, η αναφύτευση για ΠΟΠ ή ΠΓΕ προϋποθέτει εκρίζωση στην ίδια γεωγραφική περιοχή. Η αναφύτευση ακολουθεί τις ίδιες προδιαγραφές με την έκταση που εκριζώθηκε."
+        }
+      },
+      "sources": [
+        {
+          "label": "Légifrance · 20.02.2026",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053598969"
+        }
+      ]
+    },
+    "it.planting": {
+      "translations": {
+        "de": {
+          "title": "Genehmigungen für Neuanpflanzungen",
+          "body": "Für 2027 stellt das italienische Landwirtschaftsministerium landesweit 6.833,36 ha für Genehmigungen zur Neuanpflanzung von Reben bereit. Das entspricht 1 % der nationalen Rebfläche zum 31. Juli 2026."
+        },
+        "en": {
+          "title": "New planting authorisations",
+          "body": "Italy’s Ministry of Agriculture has made 6,833.36 ha available nationwide for new vine planting authorisations in 2027, equal to 1% of the national area under vines on 31 July 2026."
+        },
+        "fr": {
+          "title": "Autorisations de nouvelles plantations",
+          "body": "Pour 2027, le ministère italien de l’Agriculture met à disposition 6 833,36 ha à l’échelle nationale pour les autorisations de nouvelles plantations de vignes, soit 1 % de la superficie viticole nationale au 31 juillet 2026."
+        },
+        "it": {
+          "title": "Autorizzazioni per nuovi impianti",
+          "body": "Per il 2027 il Ministero dell’Agricoltura mette a disposizione 6.833,36 ha a livello nazionale per le autorizzazioni di nuovi impianti viticoli, pari all’1% della superficie vitata nazionale al 31 luglio 2026."
+        },
+        "es": {
+          "title": "Autorizaciones de nuevas plantaciones",
+          "body": "Para 2027, el Ministerio de Agricultura italiano pone a disposición 6.833,36 ha en todo el país para autorizar nuevas plantaciones de viñedo. Equivalen al 1 % de la superficie vitícola nacional a 31 de julio de 2026."
+        },
+        "pt": {
+          "title": "Autorizações de novas plantações",
+          "body": "Para 2027, o Ministério da Agricultura italiano disponibiliza 6 833,36 ha a nível nacional para autorizar novas plantações de vinha. Correspondem a 1 % da área vitícola nacional a 31 de julho de 2026."
+        },
+        "el": {
+          "title": "Άδειες νέων φυτεύσεων",
+          "body": "Για το 2027, το ιταλικό Υπουργείο Γεωργίας διαθέτει σε εθνικό επίπεδο 6.833,36 εκτάρια για άδειες νέων φυτεύσεων αμπέλου. Η έκταση αυτή αντιστοιχεί στο 1 % των αμπελώνων της χώρας στις 31 Ιουλίου 2026."
+        }
+      },
+      "sources": [
+        {
+          "label": "MASAF · DD n. 653688",
+          "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/25536"
+        }
+      ]
+    },
+    "es.cava": {
+      "translations": {
+        "de": {
+          "title": "Pflanzgenehmigungen in der DOP Cava",
+          "body": "Für Neuanpflanzungen im Gebiet der DOP Cava sind 2027 insgesamt höchstens 0,1 ha verfügbar. Für Anträge auf Wiederbepflanzung zur Erzeugung von DOP-Cava-Wein gelten bis einschließlich 27. Dezember 2028 die veröffentlichten Einschränkungen mit den vorgesehenen Ausnahmen."
+        },
+        "en": {
+          "title": "Planting authorisations in the Cava PDO",
+          "body": "Up to 0.1 ha in total is available for new planting in the Cava PDO area in 2027. Applications for replanting for Cava PDO wine are subject to the published restrictions and exceptions through 27 December 2028."
+        },
+        "fr": {
+          "title": "Autorisations de plantation dans la zone de l’AOP Cava",
+          "body": "En 2027, la superficie disponible pour les nouvelles plantations dans la zone de l’AOP Cava est limitée à 0,1 ha au total. Les restrictions et exceptions publiées pour les demandes de replantation destinée aux vins de l’AOP Cava s’appliquent jusqu’au 27 décembre 2028 inclus."
+        },
+        "it": {
+          "title": "Autorizzazioni di impianto nella DOP Cava",
+          "body": "Nel 2027, nell’area della DOP Cava sono disponibili al massimo 0,1 ha complessivi per nuovi impianti. Fino al 27 dicembre 2028 incluso, alle domande di reimpianto destinate alla produzione di vino DOP Cava si applicano le restrizioni e le eccezioni pubblicate."
+        },
+        "es": {
+          "title": "Autorizaciones de plantación en la DOP Cava",
+          "body": "En 2027 hay un máximo total de 0,1 ha disponibles para nuevas plantaciones en la zona de la DOP Cava. A las solicitudes de replantación para elaborar vinos de la DOP Cava se les aplican las restricciones y excepciones publicadas hasta el 27 de diciembre de 2028 inclusive."
+        },
+        "pt": {
+          "title": "Autorizações de plantação na DOP Cava",
+          "body": "Em 2027 estão disponíveis até 0,1 ha no total para novas plantações na área da DOP Cava. Aos pedidos de replantação para produção de vinho DOP Cava aplicam-se as restrições e exceções publicadas até 27 de dezembro de 2028, inclusive."
+        },
+        "el": {
+          "title": "Άδειες φύτευσης στη ζώνη ΠΟΠ Cava",
+          "body": "Το 2027 διατίθενται συνολικά έως 0,1 εκτάρια για νέες φυτεύσεις στη ζώνη ΠΟΠ Cava. Στις αιτήσεις αναφύτευσης για παραγωγή οίνου ΠΟΠ Cava εφαρμόζονται οι δημοσιευμένοι περιορισμοί και εξαιρέσεις έως και τις 27 Δεκεμβρίου 2028."
+        }
+      },
+      "sources": [
+        {
+          "label": "BOE · BOE-A-2025-26827",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26827"
+        }
+      ]
+    },
+    "pt.enrichment": {
+      "translations": {
+        "de": {
+          "title": "Frist für die Anreicherung",
+          "body": "In Festlandportugal dürfen die für die Kampagne 2026/27 genehmigten Anreicherungsverfahren nach dem 1. Januar 2027 nur noch als teilweise Konzentrierung durch Kälte durchgeführt werden."
+        },
+        "en": {
+          "title": "Enrichment deadline",
+          "body": "After 1 January 2027, the only enrichment method still permitted under the 2026/27 authorisation in mainland Portugal is partial concentration by cooling."
+        },
+        "fr": {
+          "title": "Date limite d’enrichissement",
+          "body": "Au Portugal continental, seule la concentration partielle par refroidissement reste autorisée après le 1er janvier 2027 au titre de l’autorisation d’enrichissement de la campagne 2026/27."
+        },
+        "it": {
+          "title": "Termine per l’arricchimento",
+          "body": "In Portogallo continentale, dopo il 1º gennaio 2027 l’autorizzazione all’arricchimento della campagna 2026/27 consente soltanto la concentrazione parziale mediante raffreddamento."
+        },
+        "es": {
+          "title": "Plazo de enriquecimiento",
+          "body": "En Portugal continental, después del 1 de enero de 2027 la autorización de enriquecimiento para la campaña 2026/27 solo permite la concentración parcial por enfriamiento."
+        },
+        "pt": {
+          "title": "Prazo para o enriquecimento",
+          "body": "Em Portugal continental, após 1 de janeiro de 2027, a autorização de enriquecimento para a campanha 2026/27 permite apenas a concentração parcial por arrefecimento."
+        },
+        "el": {
+          "title": "Προθεσμία εμπλουτισμού",
+          "body": "Στην ηπειρωτική Πορτογαλία, μετά την 1η Ιανουαρίου 2027 η έγκριση εμπλουτισμού για την περίοδο 2026/27 επιτρέπει μόνο τη μερική συμπύκνωση με ψύξη."
+        }
+      },
+      "sources": [
+        {
+          "label": "Diário da República · 10054/2026",
+          "url": "https://diariodarepublica.pt/dr/detalhe/despacho/10054-2026-1155718946"
+        }
+      ]
+    },
+    "gr.planting": {
+      "translations": {
+        "de": {
+          "title": "Genehmigungen für Neuanpflanzungen",
+          "body": "Die Genehmigungen für die Neuanpflanzung von Keltertraubensorten für 2027 werden elektronisch erteilt. Die Vergabe erfolgt nach Rangfolge bis zur Ausschöpfung der verfügbaren Fläche. Die Antragsfrist lief vom 1. bis 20. September 2026."
+        },
+        "en": {
+          "title": "New planting authorisations",
+          "body": "New planting authorisations for wine grape varieties for 2027 are issued electronically. They are allocated by applicant ranking until the available area is exhausted. Applications ran from 1 to 20 September 2026."
+        },
+        "fr": {
+          "title": "Autorisations de nouvelles plantations",
+          "body": "Les autorisations 2027 de nouvelles plantations de cépages de cuve sont délivrées par voie électronique, selon le classement des demandes et dans la limite des surfaces disponibles. Les demandes pouvaient être déposées du 1er au 20 septembre 2026."
+        },
+        "it": {
+          "title": "Autorizzazioni per nuovi impianti",
+          "body": "Le autorizzazioni 2027 per nuovi impianti di varietà di uve da vino sono rilasciate per via elettronica, in ordine di graduatoria e fino a esaurimento delle superfici disponibili. Le domande potevano essere presentate dal 1º al 20 settembre 2026."
+        },
+        "es": {
+          "title": "Autorizaciones de nuevas plantaciones",
+          "body": "Las autorizaciones de 2027 para nuevas plantaciones de variedades de uva de vinificación se expiden por vía electrónica, por orden de clasificación y hasta agotar la superficie disponible. El plazo de solicitud fue del 1 al 20 de septiembre de 2026."
+        },
+        "pt": {
+          "title": "Autorizações de novas plantações",
+          "body": "As autorizações de 2027 para novas plantações de castas para vinificação são emitidas por via eletrónica, por ordem de classificação e até se esgotar a área disponível. Os pedidos puderam ser apresentados de 1 a 20 de setembro de 2026."
+        },
+        "el": {
+          "title": "Άδειες νέων φυτεύσεων",
+          "body": "Οι άδειες του 2027 για νέες φυτεύσεις οινοποιήσιμων ποικιλιών χορηγούνται ηλεκτρονικά, σύμφωνα με τη σειρά κατάταξης και μέχρι να εξαντληθεί η διαθέσιμη έκταση. Οι αιτήσεις υποβάλλονταν από την 1η έως τις 20 Σεπτεμβρίου 2026."
+        }
+      },
+      "sources": [
+        {
+          "label": "ΥΠΑΑΤ · 2027",
+          "url": "https://www.minagric.gov.gr/psifiakes-ypiresies-ypaat/3438-e-services-minagric-application-for-licensing-planting-vine?highlight=WzIwMjZd"
+        },
+        {
+          "label": "ΦΕΚ Β΄ 2181/2024 · άρθρο 8",
+          "url": "https://www.minagric.gr/images/stories/docs/agrotis/Ampeli/fek2181_080424_ya916.pdf#page=16"
+        }
+      ]
+    },
+    "eu.labelling": {
+      "translations": {
+        "de": {
+          "title": "EU-Kennzeichnung entalkoholisierter Weine",
+          "body": "Ab 19. September 2027 gilt „alkoholfrei“ bis einschließlich 0,5 % vol. Bei höchstens 0,05 % vol. kommt die Angabe „0,0 %“ hinzu. „Alkoholreduziert“ gilt bei mehr als 0,5 % vol. und mindestens 30 % unter dem Mindestalkoholgehalt der Kategorie vor der Entalkoholisierung. Zuvor vorschriftsgemäß gekennzeichnete Bestände dürfen bis zur Erschöpfung weiter verkauft werden."
+        },
+        "en": {
+          "title": "EU labelling for de-alcoholised wines",
+          "body": "From 19 September 2027, “alcohol-free” applies up to 0.5% ABV inclusive, with the additional label “0,0 %” up to 0.05% ABV inclusive. “Reduced alcohol” applies above 0.5% ABV when the strength is at least 30% below the category minimum before de-alcoholisation. Stock lawfully labelled before that date may be sold until depleted."
+        },
+        "fr": {
+          "title": "Étiquetage européen des vins désalcoolisés",
+          "body": "À partir du 19 septembre 2027, la mention « sans alcool » s’applique jusqu’à 0,5 % vol. inclus et s’accompagne de « 0,0 % » jusqu’à 0,05 % vol. inclus. La mention « à teneur réduite en alcool » s’applique au-delà de 0,5 % vol. si la teneur est inférieure d’au moins 30 % au minimum de la catégorie avant désalcoolisation. Les produits étiquetés conformément aux règles avant cette date peuvent être vendus jusqu’à épuisement des stocks."
+        },
+        "it": {
+          "title": "Etichettatura UE dei vini dealcolizzati",
+          "body": "Dal 19 settembre 2027 si usa «zero alcol» fino a 0,5 % vol incluso, con l’aggiunta di «0,0 %» fino a 0,05 % vol incluso. «A tenore alcolico ridotto» si usa oltre 0,5 % vol se il tenore è inferiore di almeno il 30 % al minimo della categoria prima della dealcolizzazione. I prodotti etichettati secondo le norme prima di tale data possono essere venduti fino a esaurimento delle scorte."
+        },
+        "es": {
+          "title": "Etiquetado de la UE para vinos desalcoholizados",
+          "body": "Desde el 19 de septiembre de 2027 se aplica «sin alcohol» hasta el 0,5 % vol. inclusive, con la indicación adicional «0,0 %» hasta el 0,05 % vol. inclusive. «Reducido en alcohol» se aplica por encima del 0,5 % vol. si el grado es al menos un 30 % inferior al mínimo de la categoría antes de la desalcoholización. Los productos etiquetados con arreglo a las normas antes de esa fecha pueden venderse hasta agotar existencias."
+        },
+        "pt": {
+          "title": "Rotulagem da UE dos vinhos desalcoolizados",
+          "body": "A partir de 19 de setembro de 2027, aplica-se «sem álcool» até 0,5 % vol., inclusive, com a indicação adicional «0,0 %» até 0,05 % vol., inclusive. A menção «teor alcoólico reduzido» aplica-se acima de 0,5 % vol. quando o teor é pelo menos 30 % inferior ao mínimo da categoria antes da desalcoolização. Os produtos rotulados em conformidade com as regras antes dessa data podem ser vendidos até ao esgotamento das existências."
+        },
+        "el": {
+          "title": "Επισήμανση της ΕΕ για αποαλκοολωμένους οίνους",
+          "body": "Από τις 19 Σεπτεμβρίου 2027 χρησιμοποιείται η ένδειξη «αποαλκοολωμένο» έως και 0,5 % κατ’ όγκο, με την πρόσθετη ένδειξη «0,0 %» έως και 0,05 % κατ’ όγκο. Η ένδειξη «με μειωμένη περιεκτικότητα σε αλκοόλη» χρησιμοποιείται πάνω από 0,5 % κατ’ όγκο, εφόσον ο αλκοολικός τίτλος είναι τουλάχιστον 30 % κάτω από το ελάχιστο της κατηγορίας πριν από την αποαλκοόλωση. Προϊόντα που έφεραν νόμιμη επισήμανση πριν από αυτή την ημερομηνία μπορούν να πωλούνται μέχρι να εξαντληθούν τα αποθέματα."
+        }
+      },
+      "sources": [
+        {
+          "label": "EUR-Lex · 2026/471",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/471/oj"
+        },
+        {
+          "label": "EUR-Lex · 2026/90408",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/471/corrigendum/2026-05-22/oj"
+        }
+      ]
+    }
+  }
+}
