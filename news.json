@@ -13,6 +13,7 @@
     "DE": [
       "de.reporting",
       "de.rpPlanting",
+      "de.rpRestructuring",
       "eu.labelling"
     ],
     "AT": [
@@ -21,23 +22,32 @@
     ],
     "CH": [
       "ch.records",
-      "ch.grubbing"
+      "ch.grubbing",
+      "ch.genevaGrubbing"
     ],
     "FR": [
       "fr.grubbing",
       "fr.replanting",
+      "fr.champagneReserve",
+      "fr.bourgogneReserve",
       "eu.labelling"
     ],
     "IT": [
       "it.planting",
+      "it.coneglianoValdobbiadene",
+      "it.proseccoRegister",
+      "it.delleVenezieRegister",
       "eu.labelling"
     ],
     "ES": [
       "es.cava",
+      "es.riberaPlanting",
+      "es.ruedaPlanting",
       "eu.labelling"
     ],
     "PT": [
       "pt.enrichment",
+      "pt.madeiraCertification",
       "eu.labelling"
     ],
     "LU": [
@@ -91,31 +101,31 @@
       "translations": {
         "de": {
           "title": "Rheinland-Pfalz · Neuanpflanzungen",
-          "body": "Ab 1. Januar 2027 setzt Rheinland-Pfalz die verfügbare Fläche für Neuanpflanzungen für 2027 bis 2029 auf 0 ha pro Jahr. Das gilt für die in Anlage 2 genannten Anbau- und Landweingebiete sowie für Wein ohne geografische Angabe."
+          "body": "Ab 1. Januar 2027 setzt Rheinland-Pfalz die verfügbare Fläche für Neuanpflanzungen für 2027 bis 2029 auf 0 ha pro Jahr. Das gilt für die in Anlage 2 genannten Anbau- und Landweingebiete sowie für Wein ohne geografische Angabe. Zu den betroffenen Anbaugebieten zählen Ahr, Mittelrhein, Mosel, Nahe, Pfalz und Rheinhessen."
         },
         "en": {
           "title": "Rhineland-Palatinate · New plantings",
-          "body": "From 1 January 2027, Rhineland-Palatinate sets the area available for new vine plantings at 0 ha per year for 2027 to 2029. This applies to the wine-growing areas listed in Annex 2 and to wine without a geographical indication."
+          "body": "From 1 January 2027, Rhineland-Palatinate sets the area available for new vine plantings at 0 ha per year for 2027 to 2029. This applies to the wine-growing areas listed in Annex 2 and to wine without a geographical indication. The affected wine-growing areas include Ahr, Mittelrhein, Mosel, Nahe, Pfalz and Rheinhessen."
         },
         "fr": {
           "title": "Rhénanie-Palatinat · Nouvelles plantations",
-          "body": "À partir du 1er janvier 2027, la Rhénanie-Palatinat fixe à 0 ha par an la superficie disponible pour les nouvelles plantations de 2027 à 2029. Cette mesure s’applique aux zones viticoles de l’annexe 2 et aux vins sans indication géographique."
+          "body": "À partir du 1er janvier 2027, la Rhénanie-Palatinat fixe à 0 ha par an la superficie disponible pour les nouvelles plantations de 2027 à 2029. Cette mesure s’applique aux zones viticoles de l’annexe 2 et aux vins sans indication géographique. Les régions viticoles concernées comprennent l’Ahr, le Rhin moyen, la Moselle, la Nahe, le Palatinat et la Hesse rhénane."
         },
         "it": {
           "title": "Renania-Palatinato · Nuovi impianti",
-          "body": "Dal 1º gennaio 2027 la Renania-Palatinato fissa a 0 ha all’anno la superficie disponibile per i nuovi impianti dal 2027 al 2029. Il limite si applica alle zone viticole dell’allegato 2 e ai vini senza indicazione geografica."
+          "body": "Dal 1º gennaio 2027 la Renania-Palatinato fissa a 0 ha all’anno la superficie disponibile per i nuovi impianti dal 2027 al 2029. Il limite si applica alle zone viticole dell’allegato 2 e ai vini senza indicazione geografica. Tra le zone viticole interessate figurano Ahr, Medio Reno, Mosella, Nahe, Palatinato e Assia renana."
         },
         "es": {
           "title": "Renania-Palatinado · Nuevas plantaciones",
-          "body": "Desde el 1 de enero de 2027, Renania-Palatinado fija en 0 ha al año la superficie disponible para nuevas plantaciones entre 2027 y 2029. El límite se aplica a las zonas vitícolas del anexo 2 y a los vinos sin indicación geográfica."
+          "body": "Desde el 1 de enero de 2027, Renania-Palatinado fija en 0 ha al año la superficie disponible para nuevas plantaciones entre 2027 y 2029. El límite se aplica a las zonas vitícolas del anexo 2 y a los vinos sin indicación geográfica. Entre las zonas vitícolas afectadas figuran Ahr, Rin Medio, Mosela, Nahe, Palatinado y Hesse Renana."
         },
         "pt": {
           "title": "Renânia-Palatinado · Novas plantações",
-          "body": "A partir de 1 de janeiro de 2027, a Renânia-Palatinado fixa em 0 ha por ano a área disponível para novas plantações entre 2027 e 2029. A medida abrange as zonas vitícolas do anexo 2 e os vinhos sem indicação geográfica."
+          "body": "A partir de 1 de janeiro de 2027, a Renânia-Palatinado fixa em 0 ha por ano a área disponível para novas plantações entre 2027 e 2029. A medida abrange as zonas vitícolas do anexo 2 e os vinhos sem indicação geográfica. As zonas vitivinícolas abrangidas incluem Ahr, Médio Reno, Mosela, Nahe, Palatinado e Hesse Renana."
         },
         "el": {
           "title": "Ρηνανία-Παλατινάτο · Νέες φυτεύσεις",
-          "body": "Από την 1η Ιανουαρίου 2027, η Ρηνανία-Παλατινάτο ορίζει τη διαθέσιμη έκταση για νέες φυτεύσεις σε 0 εκτάρια ετησίως από το 2027 έως το 2029. Η ρύθμιση αφορά τις αμπελουργικές ζώνες του παραρτήματος 2 και τους οίνους χωρίς γεωγραφική ένδειξη."
+          "body": "Από την 1η Ιανουαρίου 2027, η Ρηνανία-Παλατινάτο ορίζει τη διαθέσιμη έκταση για νέες φυτεύσεις σε 0 εκτάρια ετησίως από το 2027 έως το 2029. Η ρύθμιση αφορά τις αμπελουργικές ζώνες του παραρτήματος 2 και τους οίνους χωρίς γεωγραφική ένδειξη. Οι αμπελουργικές περιοχές που καλύπτονται περιλαμβάνουν τις Ahr, Μέσο Ρήνο, Μοζέλα, Nahe, Παλατινάτο και Rheinhessen."
         }
       },
       "sources": [
@@ -281,31 +291,31 @@
       "translations": {
         "de": {
           "title": "Wiederbepflanzung in bestimmten Anbaugebieten",
-          "body": "Für Anträge bis einschließlich 31. Juli 2027 gilt in den ausgewiesenen Gebieten: Bei der Wiederbepflanzung für eine geschützte Ursprungsbezeichnung oder geografische Angabe muss die gerodete Fläche im selben geografischen Gebiet liegen. Für die Wiederbepflanzung gilt dasselbe Lastenheft wie für die gerodete Fläche."
+          "body": "Für Anträge bis einschließlich 31. Juli 2027 gilt in den ausgewiesenen Gebieten: Bei der Wiederbepflanzung für eine geschützte Ursprungsbezeichnung oder geografische Angabe muss die gerodete Fläche im selben geografischen Gebiet liegen. Für die Wiederbepflanzung gilt dasselbe Lastenheft wie für die gerodete Fläche. Anhang 3 nennt unter anderem Chinon, Vouvray, Bandol und Châteauneuf-du-Pape."
         },
         "en": {
           "title": "Replanting in designated wine-growing areas",
-          "body": "For applications made through 31 July 2027, replanting for a protected designation of origin or geographical indication in a restricted zone requires grubbing-up within the same geographical area. The same product specification applies to the replanted and grubbed-up areas."
+          "body": "For applications made through 31 July 2027, replanting for a protected designation of origin or geographical indication in a restricted zone requires grubbing-up within the same geographical area. The same product specification applies to the replanted and grubbed-up areas. Annex 3 lists areas including Chinon, Vouvray, Bandol and Châteauneuf-du-Pape."
         },
         "fr": {
           "title": "Replantation dans certaines zones viticoles",
-          "body": "Pour les demandes déposées jusqu’au 31 juillet 2027 inclus en zone de restriction, une replantation destinée à une AOP ou IGP suppose un arrachage dans la même aire géographique. La replantation doit respecter le même cahier des charges que la superficie arrachée."
+          "body": "Pour les demandes déposées jusqu’au 31 juillet 2027 inclus en zone de restriction, une replantation destinée à une AOP ou IGP suppose un arrachage dans la même aire géographique. La replantation doit respecter le même cahier des charges que la superficie arrachée. L’annexe 3 cite notamment Chinon, Vouvray, Bandol et Châteauneuf-du-Pape."
         },
         "it": {
           "title": "Reimpianto in determinate zone viticole",
-          "body": "Per le domande presentate entro il 31 luglio 2027 nelle zone soggette a restrizioni, il reimpianto destinato a una DOP o IGP richiede l’estirpazione nella stessa area geografica. Al reimpianto si applica lo stesso disciplinare della superficie estirpata."
+          "body": "Per le domande presentate entro il 31 luglio 2027 nelle zone soggette a restrizioni, il reimpianto destinato a una DOP o IGP richiede l’estirpazione nella stessa area geografica. Al reimpianto si applica lo stesso disciplinare della superficie estirpata. L’allegato 3 elenca, tra le altre, Chinon, Vouvray, Bandol e Châteauneuf-du-Pape."
         },
         "es": {
           "title": "Replantación en determinadas zonas vitícolas",
-          "body": "Para las solicitudes presentadas hasta el 31 de julio de 2027 inclusive en zonas restringidas, la replantación destinada a una DOP o IGP exige que el arranque se haya efectuado en la misma zona geográfica. La replantación debe respetar el mismo pliego de condiciones que la superficie arrancada."
+          "body": "Para las solicitudes presentadas hasta el 31 de julio de 2027 inclusive en zonas restringidas, la replantación destinada a una DOP o IGP exige que el arranque se haya efectuado en la misma zona geográfica. La replantación debe respetar el mismo pliego de condiciones que la superficie arrancada. El anexo 3 incluye, entre otras, Chinon, Vouvray, Bandol y Châteauneuf-du-Pape."
         },
         "pt": {
           "title": "Replantação em determinadas zonas vitícolas",
-          "body": "Nos pedidos apresentados até 31 de julho de 2027, inclusive, em zonas sujeitas a restrições, a replantação para uma DOP ou IGP exige que o arranque tenha ocorrido na mesma área geográfica. A replantação deve respeitar o mesmo caderno de especificações da área arrancada."
+          "body": "Nos pedidos apresentados até 31 de julho de 2027, inclusive, em zonas sujeitas a restrições, a replantação para uma DOP ou IGP exige que o arranque tenha ocorrido na mesma área geográfica. A replantação deve respeitar o mesmo caderno de especificações da área arrancada. O anexo 3 inclui, entre outras, Chinon, Vouvray, Bandol e Châteauneuf-du-Pape."
         },
         "el": {
           "title": "Αναφύτευση σε ορισμένες αμπελουργικές ζώνες",
-          "body": "Για αιτήσεις έως και τις 31 Ιουλίου 2027 στις ζώνες με περιορισμούς, η αναφύτευση για ΠΟΠ ή ΠΓΕ προϋποθέτει εκρίζωση στην ίδια γεωγραφική περιοχή. Η αναφύτευση ακολουθεί τις ίδιες προδιαγραφές με την έκταση που εκριζώθηκε."
+          "body": "Για αιτήσεις έως και τις 31 Ιουλίου 2027 στις ζώνες με περιορισμούς, η αναφύτευση για ΠΟΠ ή ΠΓΕ προϋποθέτει εκρίζωση στην ίδια γεωγραφική περιοχή. Η αναφύτευση ακολουθεί τις ίδιες προδιαγραφές με την έκταση που εκριζώθηκε. Στο παράρτημα 3 περιλαμβάνονται, μεταξύ άλλων, οι περιοχές Chinon, Vouvray, Bandol και Châteauneuf-du-Pape."
         }
       },
       "sources": [
@@ -433,31 +443,31 @@
       "translations": {
         "de": {
           "title": "Genehmigungen für Neuanpflanzungen",
-          "body": "Die Genehmigungen für die Neuanpflanzung von Keltertraubensorten für 2027 werden elektronisch erteilt. Die Vergabe erfolgt nach Rangfolge bis zur Ausschöpfung der verfügbaren Fläche. Die Antragsfrist lief vom 1. bis 20. September 2026."
+          "body": "Anträge auf Neuanpflanzung von Keltertraubensorten für 2027 wurden vom 1. bis 20. September 2026 elektronisch gestellt. Liegt die genehmigungsfähige beantragte Rebfläche über dem landesweiten Kontingent, erfolgt die Vergabe in neun regionalen Gruppen. In der Rangfolge zählt auch die Mitgliedschaft in einem anerkannten Zusammenschluss der Weinbranche."
         },
         "en": {
           "title": "New planting authorisations",
-          "body": "New planting authorisations for wine grape varieties for 2027 are issued electronically. They are allocated by applicant ranking until the available area is exhausted. Applications ran from 1 to 20 September 2026."
+          "body": "Applications for new wine grape plantings for 2027 were submitted electronically from 1 to 20 September 2026. If the eligible area requested exceeds the national allocation, authorisations are allocated in nine regional groups. Membership of a recognised wine-sector body also counts in the ranking."
         },
         "fr": {
           "title": "Autorisations de nouvelles plantations",
-          "body": "Les autorisations 2027 de nouvelles plantations de cépages de cuve sont délivrées par voie électronique, selon le classement des demandes et dans la limite des surfaces disponibles. Les demandes pouvaient être déposées du 1er au 20 septembre 2026."
+          "body": "Les demandes de plantations nouvelles de raisins de cuve pour 2027 ont été déposées en ligne du 1er au 20 septembre 2026. Si la surface admissible demandée dépasse l’enveloppe nationale, l’attribution s’effectue dans neuf groupes régionaux. L’adhésion à un organisme reconnu de la filière vitivinicole compte aussi dans le classement."
         },
         "it": {
           "title": "Autorizzazioni per nuovi impianti",
-          "body": "Le autorizzazioni 2027 per nuovi impianti di varietà di uve da vino sono rilasciate per via elettronica, in ordine di graduatoria e fino a esaurimento delle superfici disponibili. Le domande potevano essere presentate dal 1º al 20 settembre 2026."
+          "body": "Le domande per nuovi impianti di uve da vino per il 2027 sono state presentate online dal 1º al 20 settembre 2026. Se la superficie ammissibile richiesta supera il contingente nazionale, le autorizzazioni sono ripartite in nove gruppi regionali. Nella graduatoria conta anche l’adesione a un organismo riconosciuto del settore vitivinicolo."
         },
         "es": {
           "title": "Autorizaciones de nuevas plantaciones",
-          "body": "Las autorizaciones de 2027 para nuevas plantaciones de variedades de uva de vinificación se expiden por vía electrónica, por orden de clasificación y hasta agotar la superficie disponible. El plazo de solicitud fue del 1 al 20 de septiembre de 2026."
+          "body": "Las solicitudes de nuevas plantaciones de uva de vinificación para 2027 se presentaron por vía electrónica del 1 al 20 de septiembre de 2026. Si la superficie admisible solicitada supera el cupo nacional, las autorizaciones se asignan en nueve grupos regionales. En la clasificación también cuenta la pertenencia a una entidad reconocida del sector vitivinícola."
         },
         "pt": {
           "title": "Autorizações de novas plantações",
-          "body": "As autorizações de 2027 para novas plantações de castas para vinificação são emitidas por via eletrónica, por ordem de classificação e até se esgotar a área disponível. Os pedidos puderam ser apresentados de 1 a 20 de setembro de 2026."
+          "body": "As candidaturas à plantação de novas vinhas para uvas de vinificação em 2027 foram apresentadas eletronicamente de 1 a 20 de setembro de 2026. Se a área elegível pedida exceder o contingente nacional, as autorizações são distribuídas por nove grupos regionais. A pertença a uma organização reconhecida do setor vitivinícola também conta na classificação."
         },
         "el": {
           "title": "Άδειες νέων φυτεύσεων",
-          "body": "Οι άδειες του 2027 για νέες φυτεύσεις οινοποιήσιμων ποικιλιών χορηγούνται ηλεκτρονικά, σύμφωνα με τη σειρά κατάταξης και μέχρι να εξαντληθεί η διαθέσιμη έκταση. Οι αιτήσεις υποβάλλονταν από την 1η έως τις 20 Σεπτεμβρίου 2026."
+          "body": "Οι αιτήσεις για νέες φυτεύσεις οινοποιήσιμων ποικιλιών για το 2027 υποβλήθηκαν ηλεκτρονικά από 1 έως 20 Σεπτεμβρίου 2026. Αν η επιλέξιμη αιτούμενη έκταση υπερβαίνει το εθνικό όριο, οι άδειες κατανέμονται σε εννέα περιφερειακές ομάδες. Στη μοριοδότηση προσμετράται και η συμμετοχή σε αναγνωρισμένο συλλογικό φορέα του αμπελοοινικού τομέα."
         }
       },
       "sources": [
@@ -468,6 +478,10 @@
         {
           "label": "ΦΕΚ Β΄ 2181/2024 · άρθρο 8",
           "url": "https://www.minagric.gr/images/stories/docs/agrotis/Ampeli/fek2181_080424_ya916.pdf#page=16"
+        },
+        {
+          "label": "Περιφέρεια Κεντρικής Μακεδονίας · 2027",
+          "url": "https://www.pkm.gov.gr/wp-content/uploads/2026/08/DELTIO-TYPOU-%CE%9D%CE%A6-2027-1.pdf"
         }
       ]
     },
@@ -510,6 +524,402 @@
         {
           "label": "EUR-Lex · 2026/90408",
           "url": "https://eur-lex.europa.eu/eli/reg/2026/471/corrigendum/2026-05-22/oj"
+        }
+      ]
+    },
+    "de.rpRestructuring": {
+      "translations": {
+        "de": {
+          "title": "Rheinland-Pfalz · Umbau von Rebflächen",
+          "body": "Für die Förderung der Pflanzung 2027 läuft das Antragsverfahren Teil 2 vom 4. Januar bis zum 1. Februar 2027. Für Flächen in Flurbereinigungsverfahren gilt im Jahr der Besitzeinweisung der 30. April 2027. Die Fertigstellung kann nur bis zum 30. Juni 2027 gemeldet werden. Der Termin Ende Dezember entfällt."
+        },
+        "en": {
+          "title": "Rhineland-Palatinate · Vineyard restructuring",
+          "body": "Part 2 applications for 2027 planting aid are open from 4 January to 1 February 2027. For plots under land consolidation, the deadline in the year possession is assigned is 30 April 2027. Completion must be declared by 30 June 2027. The December deadline is removed."
+        },
+        "fr": {
+          "title": "Rhénanie-Palatinat · Restructuration du vignoble",
+          "body": "Le volet 2 des demandes d’aide à la plantation 2027 est ouvert du 4 janvier au 1er février 2027. Pour les parcelles en remembrement, l’échéance est fixée au 30 avril 2027 l’année de la prise de possession. L’achèvement doit être déclaré au plus tard le 30 juin 2027. L’échéance de décembre est supprimée."
+        },
+        "it": {
+          "title": "Renania-Palatinato · Ristrutturazione dei vigneti",
+          "body": "La fase 2 delle domande di aiuto per gli impianti del 2027 va dal 4 gennaio al 1º febbraio 2027. Per i terreni interessati da riordino fondiario, nell’anno dell’immissione in possesso il termine è il 30 aprile 2027. La conclusione dei lavori va dichiarata entro il 30 giugno 2027. La scadenza di dicembre è soppressa."
+        },
+        "es": {
+          "title": "Renania-Palatinado · Reestructuración del viñedo",
+          "body": "La fase 2 de las solicitudes de ayuda para plantaciones de 2027 va del 4 de enero al 1 de febrero de 2027. En parcelas en concentración parcelaria, el plazo del año de toma de posesión es el 30 de abril de 2027. El fin de los trabajos debe declararse antes de que termine el 30 de junio de 2027. Se suprime el plazo de diciembre."
+        },
+        "pt": {
+          "title": "Renânia-Palatinado · Reestruturação das vinhas",
+          "body": "A fase 2 das candidaturas ao apoio à plantação de 2027 decorre de 4 de janeiro a 1 de fevereiro de 2027. Para parcelas em emparcelamento, o prazo no ano de tomada de posse é 30 de abril de 2027. A conclusão tem de ser comunicada até 30 de junho de 2027. O prazo de dezembro é eliminado."
+        },
+        "el": {
+          "title": "Ρηνανία-Παλατινάτο · Αναδιάρθρωση αμπελώνων",
+          "body": "Η δεύτερη φάση αιτήσεων για ενίσχυση φύτευσης το 2027 διαρκεί από 4 Ιανουαρίου έως 1 Φεβρουαρίου 2027. Για αγροτεμάχια σε αναδασμό, η προθεσμία κατά το έτος ανάληψης της κατοχής είναι 30 Απριλίου 2027. Η ολοκλήρωση δηλώνεται έως 30 Ιουνίου 2027. Η προθεσμία του Δεκεμβρίου καταργείται."
+        }
+      },
+      "sources": [
+        {
+          "label": "Land Rheinland-Pfalz · Pflanzung 2027",
+          "url": "https://mlwuf.rlp.de/themen/weinbau/foerderung/umstrukturierung"
+        },
+        {
+          "label": "Weinbaurichtlinie 2027",
+          "url": "https://mlwuf.rlp.de/fileadmin/14/Themen/Weinbau/Umstrukturierung/Teil_2/Weinbaurichtlinie_2027.pdf"
+        }
+      ]
+    },
+    "ch.genevaGrubbing": {
+      "translations": {
+        "de": {
+          "title": "Genf · Fristen für geförderte Rodungen",
+          "body": "Für bewilligte vorübergehende Rodungen im Kanton Genf gelten 2027 zwei Fristen: vor der Lese bis 31. Juli, nach der Lese bis 30. November. Auf den betroffenen Parzellen dürfen ab der Rodung zehn Jahre lang keine Reben neu gepflanzt werden."
+        },
+        "en": {
+          "title": "Geneva · Deadlines for subsidised grubbing-up",
+          "body": "Geneva has two deadlines for approved temporary grubbing-up in 2027: 31 July before harvest or 30 November after harvest. Vines may not be replanted on the plots for ten years from grubbing-up."
+        },
+        "fr": {
+          "title": "Genève · Délais d’arrachage subventionné",
+          "body": "Pour les arrachages temporaires autorisés à Genève en 2027, deux échéances s’appliquent : le 31 juillet avant les vendanges et le 30 novembre après les vendanges. La replantation de vigne sur les parcelles est interdite pendant dix ans à compter de l’arrachage."
+        },
+        "it": {
+          "title": "Ginevra · Termini per l’estirpazione sovvenzionata",
+          "body": "Per le estirpazioni temporanee autorizzate a Ginevra nel 2027 i termini sono il 31 luglio prima della vendemmia e il 30 novembre dopo la vendemmia. Nelle particelle interessate è vietato reimpiantare viti per dieci anni dall’estirpazione."
+        },
+        "es": {
+          "title": "Ginebra · Plazos de arranque subvencionado",
+          "body": "En Ginebra, los arranques temporales autorizados para 2027 deben realizarse como máximo el 31 de julio antes de vendimia o el 30 de noviembre después de vendimia. Está prohibido replantar vides en las parcelas durante diez años desde el arranque."
+        },
+        "pt": {
+          "title": "Genebra · Prazos de arranque apoiado",
+          "body": "Para os arranques temporários autorizados em Genebra em 2027, o prazo é 31 de julho antes da vindima ou 30 de novembro após a vindima. É proibido replantar videiras nas parcelas durante dez anos a contar do arranque."
+        },
+        "el": {
+          "title": "Γενεύη · Προθεσμίες επιδοτούμενης εκρίζωσης",
+          "body": "Για εγκεκριμένες προσωρινές εκριζώσεις στη Γενεύη το 2027, οι προθεσμίες είναι 31 Ιουλίου πριν από τον τρύγο και 30 Νοεμβρίου μετά τον τρύγο. Η αναφύτευση των αγροτεμαχίων με αμπέλια απαγορεύεται για δέκα έτη από την εκρίζωση."
+        }
+      },
+      "sources": [
+        {
+          "label": "Kanton Genf · Arrachage 2027",
+          "url": "https://www.ge.ch/mesure-arrachage-temporaire-vignes"
+        }
+      ]
+    },
+    "fr.champagneReserve": {
+      "translations": {
+        "de": {
+          "title": "Champagne · Reserve für Grundwein",
+          "body": "Die Regelung zur Reserve von Grundwein für Champagne AOC wurde bis zum 31. Juli 2027 verbindlich verlängert. Der Versorgungsbeschluss V.1.2026 für das Weinwirtschaftsjahr 2026/27 gilt verbindlich für Erzeuger, Genossenschaften und Händler im abgegrenzten Gebiet."
+        },
+        "en": {
+          "title": "Champagne · Base wine reserve",
+          "body": "The rules on the reserve of base wines for Champagne AOC have been extended as binding until 31 July 2027. Supply decision V.1.2026 for the 2026/27 marketing year is binding on growers, cooperatives and merchants in the defined area."
+        },
+        "fr": {
+          "title": "Champagne · Réserve de vins de base",
+          "body": "Les règles relatives à la réserve de vins de base de l’AOC Champagne sont prolongées et rendues obligatoires jusqu’au 31 juillet 2027. La décision d’approvisionnement V.1.2026 pour la campagne 2026/27 s’impose aux récoltants, coopératives et négociants de l’aire délimitée."
+        },
+        "it": {
+          "title": "Champagne · Riserva di vini base",
+          "body": "Le norme sulla riserva di vini base per l’AOC Champagne sono prorogate con efficacia obbligatoria fino al 31 luglio 2027. La decisione V.1.2026 sull’approvvigionamento per la campagna 2026/27 è vincolante per viticoltori, cooperative e commercianti nell’area delimitata."
+        },
+        "es": {
+          "title": "Champagne · Reserva de vinos base",
+          "body": "Las normas sobre la reserva de vinos base de la AOC Champagne se prorrogan con carácter obligatorio hasta el 31 de julio de 2027. La decisión de abastecimiento V.1.2026 para la campaña 2026/27 es obligatoria para viticultores, cooperativas y comerciantes de la zona delimitada."
+        },
+        "pt": {
+          "title": "Champagne · Reserva de vinhos de base",
+          "body": "As regras da reserva de vinhos de base da AOC Champagne são prorrogadas com caráter obrigatório até 31 de julho de 2027. A decisão de abastecimento V.1.2026 para a campanha 2026/27 é obrigatória para viticultores, cooperativas e comerciantes da área delimitada."
+        },
+        "el": {
+          "title": "Καμπανία · Απόθεμα οίνων βάσης",
+          "body": "Οι κανόνες για το απόθεμα οίνων βάσης της AOC Champagne παρατείνονται υποχρεωτικά έως τις 31 Ιουλίου 2027. Η απόφαση εφοδιασμού V.1.2026 για την περίοδο 2026/27 είναι δεσμευτική για αμπελουργούς, συνεταιρισμούς και εμπόρους στην οριοθετημένη ζώνη."
+        }
+      },
+      "sources": [
+        {
+          "label": "Légifrance · Arrêté du 18.11.2026",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055111631/"
+        }
+      ]
+    },
+    "fr.bourgogneReserve": {
+      "translations": {
+        "de": {
+          "title": "Burgund · Reserve beim Crémant",
+          "body": "Für Erzeuger, Erzeugergemeinschaften und Weinbereiter von Crémant de Bourgogne gilt in der Kampagne 2026/27 ein verbindlicher Beschluss zur Bildung einer Reserve aus der Ernte 2026. Grundlage ist die vom Ministerium genehmigte Ergänzung zum Abkommen des Burgunder Weinbauverbands BIVB."
+        },
+        "en": {
+          "title": "Burgundy · Crémant reserve",
+          "body": "Crémant de Bourgogne growers, producer groups and winemakers are subject to a binding decision for the 2026/27 wine year on setting aside a reserve from the 2026 harvest. The ministry approved the amendment to the Burgundy wine industry body BIVB’s agreement."
+        },
+        "fr": {
+          "title": "Bourgogne · Réserve de crémant",
+          "body": "Pour la campagne 2026/27, une décision obligatoire prévoit la mise en réserve de crémant de Bourgogne issu de la récolte 2026. Elle s’applique aux viticulteurs, groupements de producteurs et vinificateurs concernés, conformément à l’avenant du BIVB approuvé par le ministère."
+        },
+        "it": {
+          "title": "Borgogna · Riserva di Crémant",
+          "body": "Per la campagna 2026/27 è vincolante la decisione di costituire una riserva di Crémant de Bourgogne della vendemmia 2026. Si applica ai viticoltori, ai gruppi di produttori e ai vinificatori interessati, in base all’addendum del BIVB approvato dal ministero."
+        },
+        "es": {
+          "title": "Borgoña · Reserva de Crémant",
+          "body": "En la campaña 2026/27 es obligatoria la decisión de constituir una reserva de Crémant de Bourgogne de la vendimia 2026. Se aplica a viticultores, agrupaciones de productores y elaboradores afectados, conforme a la adenda del BIVB aprobada por el ministerio."
+        },
+        "pt": {
+          "title": "Borgonha · Reserva de Crémant",
+          "body": "Na campanha 2026/27 é obrigatória a decisão de constituir uma reserva de Crémant de Bourgogne da vindima de 2026. Aplica-se aos viticultores, agrupamentos de produtores e vinificadores abrangidos, nos termos da adenda do BIVB aprovada pelo ministério."
+        },
+        "el": {
+          "title": "Βουργουνδία · Απόθεμα Crémant",
+          "body": "Για την περίοδο 2026/27 ισχύει δεσμευτική απόφαση για τη δημιουργία αποθέματος Crémant de Bourgogne από τον τρύγο του 2026. Εφαρμόζεται στους ενδιαφερόμενους αμπελουργούς, στις ομάδες παραγωγών και στους οινοποιούς, βάσει της συμπληρωματικής συμφωνίας του BIVB που ενέκρινε το υπουργείο."
+        }
+      },
+      "sources": [
+        {
+          "label": "Légifrance · Arrêté du 26.11.2026",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168220"
+        }
+      ]
+    },
+    "it.coneglianoValdobbiadene": {
+      "translations": {
+        "de": {
+          "title": "Conegliano Valdobbiadene · DOCG-Zuordnung",
+          "body": "Für die Ernten 2027 und 2028 bleibt die DOCG-Zuordnung für Flächen verbindlich, deren Trauben 2025 für Conegliano Valdobbiadene Prosecco DOCG gemeldet wurden. Wurden die Trauben 2025 und erneut 2026 für eine andere Herkunftsbezeichnung gemeldet, dürfen sie 2027 und 2028 für diese DOCG nicht beansprucht werden."
+        },
+        "en": {
+          "title": "Conegliano Valdobbiadene · DOCG designation",
+          "body": "For the 2027 and 2028 harvests, the DOCG designation remains binding for plots whose grapes were declared for Conegliano Valdobbiadene Prosecco DOCG in 2025. Grapes declared for another geographical designation in both 2025 and 2026 cannot be claimed for this DOCG in 2027 or 2028."
+        },
+        "fr": {
+          "title": "Conegliano Valdobbiadene · Revendication DOCG",
+          "body": "Pour les vendanges 2027 et 2028, l’affectation à la DOCG reste obligatoire pour les parcelles dont les raisins ont été déclarés en Conegliano Valdobbiadene Prosecco DOCG en 2025. Les raisins déclarés sous une autre indication géographique en 2025 et en 2026 ne peuvent pas revendiquer cette DOCG en 2027 ni en 2028."
+        },
+        "it": {
+          "title": "Conegliano Valdobbiadene · Rivendicazione DOCG",
+          "body": "Per le vendemmie 2027 e 2028 resta obbligatoria la destinazione alla DOCG delle uve dei vigneti rivendicati a Conegliano Valdobbiadene Prosecco DOCG nel 2025. Le uve destinate ad altra DO o IG sia nel 2025 sia nel 2026 non possono essere rivendicate a questa DOCG nel 2027 e nel 2028."
+        },
+        "es": {
+          "title": "Conegliano Valdobbiadene · Declaración DOCG",
+          "body": "En las vendimias 2027 y 2028 se mantiene la obligación de destinar a esta DOCG las uvas declaradas para Conegliano Valdobbiadene Prosecco DOCG en 2025. Las uvas declaradas para otra indicación geográfica tanto en 2025 como en 2026 no pueden acogerse a esta DOCG en 2027 ni en 2028."
+        },
+        "pt": {
+          "title": "Conegliano Valdobbiadene · Reivindicação DOCG",
+          "body": "Nas vindimas de 2027 e 2028 mantém-se a afetação obrigatória à DOCG das uvas declaradas em 2025 para Conegliano Valdobbiadene Prosecco DOCG. As uvas declaradas para outra indicação geográfica em 2025 e 2026 não podem reivindicar esta DOCG em 2027 nem em 2028."
+        },
+        "el": {
+          "title": "Conegliano Valdobbiadene · Δήλωση DOCG",
+          "body": "Για τους τρύγους 2027 και 2028 παραμένει υποχρεωτική η διάθεση στη DOCG των σταφυλιών από αμπελώνες που δηλώθηκαν για Conegliano Valdobbiadene Prosecco DOCG το 2025. Σταφύλια που δηλώθηκαν για άλλη γεωγραφική ένδειξη τόσο το 2025 όσο και το 2026 δεν μπορούν να δηλωθούν για αυτήν τη DOCG το 2027 ή το 2028."
+        }
+      },
+      "sources": [
+        {
+          "label": "BUR Veneto · Decreto DOCG",
+          "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDecreto.aspx?id=590078"
+        }
+      ]
+    },
+    "it.proseccoRegister": {
+      "translations": {
+        "de": {
+          "title": "Prosecco DOC · Eintragung von Rebflächen",
+          "body": "In Venetien und Friaul-Julisch Venetien bleibt die Eintragung bestimmter Rebflächen für Prosecco DOC bis einschließlich der Kampagne 2028/29 ausgesetzt. Die Verfügungen betreffen Glera, Pinot noir sowie Chardonnay, Pinot blanc und Pinot gris. Für bereits zugelassene Flächen gelten Ausnahmen bei Wiederbepflanzung."
+        },
+        "en": {
+          "title": "Prosecco DOC · Vineyard registration",
+          "body": "In Veneto and Friuli Venezia Giulia, registration of certain vineyards for Prosecco DOC remains suspended through the 2028/29 wine year. The measures cover Glera, Pinot noir, Chardonnay, Pinot blanc and Pinot gris. Replanting exceptions apply to eligible plots."
+        },
+        "fr": {
+          "title": "Prosecco DOC · Inscription des vignes",
+          "body": "En Vénétie et dans le Frioul-Vénétie Julienne, l’inscription de certaines parcelles à la DOC Prosecco reste suspendue jusqu’à la campagne 2028/29 incluse. Les mesures concernent le glera, le pinot noir, le chardonnay, le pinot blanc et le pinot gris. Des exceptions s’appliquent aux replantations de parcelles déjà admises."
+        },
+        "it": {
+          "title": "Prosecco DOC · Iscrizione dei vigneti",
+          "body": "In Veneto e Friuli Venezia Giulia resta sospesa, fino alla campagna 2028/29 compresa, l’iscrizione di determinate superfici ai fini della DOC Prosecco. I provvedimenti riguardano Glera, Pinot nero, Chardonnay, Pinot bianco e Pinot grigio. Sono previste eccezioni per il reimpianto di superfici già idonee."
+        },
+        "es": {
+          "title": "Prosecco DOC · Inscripción de viñedos",
+          "body": "En Véneto y Friul-Venecia Julia se mantiene suspendida hasta la campaña 2028/29 inclusive la inscripción de determinadas parcelas para la DOC Prosecco. Las medidas afectan a glera, pinot noir, chardonnay, pinot blanc y pinot gris. Se aplican excepciones a la replantación de parcelas ya aptas."
+        },
+        "pt": {
+          "title": "Prosecco DOC · Inscrição de vinhas",
+          "body": "No Véneto e em Friul-Veneza Júlia, a inscrição de certas parcelas para a DOC Prosecco continua suspensa até à campanha 2028/29 inclusive. Os diplomas abrangem glera, pinot noir, chardonnay, pinot blanc e pinot gris. Há exceções para a replantação de parcelas já elegíveis."
+        },
+        "el": {
+          "title": "Prosecco DOC · Καταχώριση αμπελώνων",
+          "body": "Στο Βένετο και τη Φρίουλι-Βενέτσια Τζούλια η καταχώριση ορισμένων αμπελώνων για τη DOC Prosecco παραμένει σε αναστολή έως και την αμπελοοινική περίοδο 2028/29. Τα μέτρα αφορούν Glera, Pinot noir, Chardonnay, Pinot blanc και Pinot gris. Προβλέπονται εξαιρέσεις για την αναφύτευση ήδη επιλέξιμων εκτάσεων."
+        }
+      },
+      "sources": [
+        {
+          "label": "BUR Veneto · Glera",
+          "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDecreto.aspx?id=586580"
+        },
+        {
+          "label": "BUR Veneto · Chardonnay, Pinot bianco, Pinot grigio",
+          "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDecreto.aspx?id=586577"
+        },
+        {
+          "label": "Friuli Venezia Giulia · Delibera 972/2026",
+          "url": "https://mtom.regione.fvg.it/storage/2026_972/Testo%20integrale%20della%20Delibera%20n%20972-2026.pdf"
+        }
+      ]
+    },
+    "it.delleVenezieRegister": {
+      "translations": {
+        "de": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "Für die Kampagne 2027/28 bleibt die Eintragung bestimmter nach dem 31. Juli 2021 angelegter Pinot-grigio-Flächen zur Erzeugung von Delle Venezie DOC ausgesetzt. Der Beschluss ist mit Friaul-Julisch Venetien und der Provinz Trient abgestimmt. Ausnahmen gelten unter anderem bei Wiederbepflanzung bereits zugelassener Flächen."
+        },
+        "en": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "For 2027/28, registration of certain Pinot grigio plots planted after 31 July 2021 for Delle Venezie DOC remains suspended. The decision was coordinated with Friuli Venezia Giulia and the Province of Trento. Exceptions include replanting eligible plots."
+        },
+        "fr": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "Pour la campagne 2027/28, l’inscription de certaines parcelles de pinot grigio plantées après le 31 juillet 2021 pour la DOC Delle Venezie reste suspendue. La décision est coordonnée avec le Frioul-Vénétie Julienne et la province de Trente. Des exceptions concernent notamment la replantation de parcelles déjà admises."
+        },
+        "it": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "Per la campagna 2027/28 resta sospesa l’iscrizione, ai fini della DOC Delle Venezie, di determinate superfici di Pinot grigio impiantate dopo il 31 luglio 2021. Il provvedimento è concordato con il Friuli Venezia Giulia e la Provincia di Trento. Tra le eccezioni rientra il reimpianto di superfici già idonee."
+        },
+        "es": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "En la campaña 2027/28 sigue suspendida la inscripción de determinadas parcelas de pinot grigio plantadas después del 31 de julio de 2021 para la DOC Delle Venezie. La medida se acordó con Friul-Venecia Julia y la provincia de Trento. Entre las excepciones está la replantación de parcelas ya aptas."
+        },
+        "pt": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "Na campanha 2027/28 mantém-se suspensa a inscrição para a DOC Delle Venezie de certas parcelas de pinot grigio plantadas após 31 de julho de 2021. A decisão foi acordada com Friul-Veneza Júlia e a província de Trento. As exceções incluem a replantação de parcelas já elegíveis."
+        },
+        "el": {
+          "title": "Delle Venezie DOC · Pinot grigio",
+          "body": "Για την περίοδο 2027/28 παραμένει σε αναστολή η καταχώριση για τη DOC Delle Venezie ορισμένων εκτάσεων Pinot grigio που φυτεύτηκαν μετά τις 31 Ιουλίου 2021. Η απόφαση έχει συμφωνηθεί με τη Φρίουλι-Βενέτσια Τζούλια και την επαρχία του Τρέντο. Στις εξαιρέσεις περιλαμβάνεται η αναφύτευση ήδη επιλέξιμων εκτάσεων."
+        }
+      },
+      "sources": [
+        {
+          "label": "BUR Veneto · Decreto 16410/2026",
+          "url": "https://bur.regione.veneto.it/BurvServices/pubblica/DettaglioDecreto.aspx?id=588360"
+        }
+      ]
+    },
+    "es.riberaPlanting": {
+      "translations": {
+        "de": {
+          "title": "Ribera del Duero · Pflanzgenehmigungen",
+          "body": "Kastilien und León begrenzt die Genehmigungen für Neuanpflanzungen im Gebiet der DOP Ribera del Duero 2027 auf insgesamt 0,1 ha. Für Wiederbepflanzungen zur Erzeugung von Wein dieser DOP gilt eine Beschränkung auf 0 ha nach den Bedingungen der amtlichen Entscheidung."
+        },
+        "en": {
+          "title": "Ribera del Duero · Planting authorisations",
+          "body": "Castile and León limits new vine planting authorisations within the Ribera del Duero PDO area to a total of 0.1 ha in 2027. Replanting for wine from this PDO is restricted to 0 ha under the conditions of the official decision."
+        },
+        "fr": {
+          "title": "Ribera del Duero · Autorisations de plantation",
+          "body": "La Castille-et-León limite à 0,1 ha au total les autorisations de plantation nouvelle pour 2027 dans l’aire de l’AOP Ribera del Duero. Les replantations destinées à cette AOP sont limitées à 0 ha selon les conditions de la décision officielle."
+        },
+        "it": {
+          "title": "Ribera del Duero · Autorizzazioni all’impianto",
+          "body": "Castiglia e León limita a 0,1 ha complessivi le autorizzazioni per nuovi impianti nel 2027 nella zona della DOP Ribera del Duero. I reimpianti destinati alla produzione di vino di questa DOP sono limitati a 0 ha alle condizioni della decisione ufficiale."
+        },
+        "es": {
+          "title": "Ribera del Duero · Autorizaciones de plantación",
+          "body": "Castilla y León limita a 0,1 ha en total las autorizaciones de nuevas plantaciones en 2027 en el ámbito de la DOP Ribera del Duero. Las replantaciones destinadas a vino de esta DOP se restringen a 0 ha en las condiciones de la resolución oficial."
+        },
+        "pt": {
+          "title": "Ribera del Duero · Autorizações de plantação",
+          "body": "Castela e Leão limita a 0,1 ha no total as autorizações de novas plantações em 2027 na área da DOP Ribera del Duero. As replantações destinadas a vinho desta DOP ficam limitadas a 0 ha nas condições da decisão oficial."
+        },
+        "el": {
+          "title": "Ribera del Duero · Άδειες φύτευσης",
+          "body": "Η Καστίλλη και Λεόν περιορίζει τις άδειες νέας φύτευσης στην περιοχή ΠΟΠ Ribera del Duero για το 2027 σε συνολικά 0,1 εκτάρια. Για αναφυτεύσεις με προορισμό οίνο αυτής της ΠΟΠ ισχύει όριο 0 εκταρίων υπό τους όρους της επίσημης απόφασης."
+        }
+      },
+      "sources": [
+        {
+          "label": "BOCyL · Resolución de 10.11.2026",
+          "url": "https://bocyl.jcyl.es/boletines/2026/11/16/pdf/BOCYL-D-16112026-221-23.pdf"
+        },
+        {
+          "label": "BOCyL · Corrección de errores",
+          "url": "https://bocyl.jcyl.es/boletines/2026/11/18/pdf/BOCYL-D-18112026-223-14.pdf"
+        }
+      ]
+    },
+    "es.ruedaPlanting": {
+      "translations": {
+        "de": {
+          "title": "Rueda · Pflanzgenehmigungen",
+          "body": "Für Neuanpflanzungen in der DOP Rueda gilt auch 2027 eine Obergrenze von insgesamt 1 ha. Die veröffentlichte Entscheidung weist für dieses Gebiet zugleich eine vollständige Beschränkung der Wiederbepflanzungsgenehmigungen aus. Sie gilt für 2026 bis 2028."
+        },
+        "en": {
+          "title": "Rueda · Planting authorisations",
+          "body": "New plantings in the Rueda PDO are limited to a total of 1 ha in 2027. The published decision also lists a full restriction on replanting authorisations in the area. It applies for 2026 to 2028."
+        },
+        "fr": {
+          "title": "Rueda · Autorisations de plantation",
+          "body": "Les plantations nouvelles dans l’aire de l’AOP Rueda sont limitées à 1 ha au total en 2027. La décision publiée indique également une restriction totale des autorisations de replantation dans l’aire. Elle s’applique de 2026 à 2028."
+        },
+        "it": {
+          "title": "Rueda · Autorizzazioni all’impianto",
+          "body": "Per i nuovi impianti nella DOP Rueda nel 2027 si applica un limite complessivo di 1 ha. La decisione pubblicata indica anche la restrizione totale delle autorizzazioni al reimpianto nella zona. Vale dal 2026 al 2028."
+        },
+        "es": {
+          "title": "Rueda · Autorizaciones de plantación",
+          "body": "Las nuevas plantaciones en la DOP Rueda se limitan a 1 ha en total en 2027. La decisión publicada recoge además una restricción total de las autorizaciones de replantación en el ámbito de la DOP. Se aplica de 2026 a 2028."
+        },
+        "pt": {
+          "title": "Rueda · Autorizações de plantação",
+          "body": "As novas plantações na DOP Rueda estão limitadas a 1 ha no total em 2027. A decisão publicada indica também uma restrição total às autorizações de replantação na área. Aplica-se de 2026 a 2028."
+        },
+        "el": {
+          "title": "Rueda · Άδειες φύτευσης",
+          "body": "Οι νέες φυτεύσεις στην ΠΟΠ Rueda περιορίζονται συνολικά σε 1 εκτάριο για το 2027. Η δημοσιευμένη απόφαση προβλέπει επίσης πλήρη περιορισμό των αδειών αναφύτευσης στη ζώνη. Ισχύει για την περίοδο 2026 έως 2028."
+        }
+      },
+      "sources": [
+        {
+          "label": "BOE · BOE-A-2025-26827",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26827"
+        }
+      ]
+    },
+    "pt.madeiraCertification": {
+      "translations": {
+        "de": {
+          "title": "Madeira · Zertifizierungsgebühr 2027",
+          "body": "Ab 1. Januar 2027 beträgt die Zertifizierungsgebühr des IVBAM 0,035203 Euro je Liter. Der Satz gilt für die in der Bekanntmachung aufgeführten Weine, Schaumweine, Weinbrände und Weinessige mit DO Madeira, DO Madeirense oder IG Terras Madeirenses."
+        },
+        "en": {
+          "title": "Madeira · 2027 certification fee",
+          "body": "From 1 January 2027, IVBAM’s certification fee is €0.035203 per litre. It applies to the wines, sparkling wines, wine spirits and wine vinegars listed in the notice under DO Madeira, DO Madeirense or IG Terras Madeirenses."
+        },
+        "fr": {
+          "title": "Madère · Redevance de certification 2027",
+          "body": "À compter du 1er janvier 2027, la redevance de certification de l’IVBAM est de 0,035203 € par litre. Elle s’applique aux vins, vins mousseux, eaux-de-vie de vin et vinaigres de vin énumérés dans l’avis sous les DO Madeira, DO Madeirense ou IG Terras Madeirenses."
+        },
+        "it": {
+          "title": "Madeira · Tariffa di certificazione 2027",
+          "body": "Dal 1º gennaio 2027 la tariffa di certificazione dell’IVBAM è di 0,035203 € al litro. Si applica ai vini, spumanti, acquaviti di vino e aceti di vino elencati nell’avviso con DO Madeira, DO Madeirense o IG Terras Madeirenses."
+        },
+        "es": {
+          "title": "Madeira · Tasa de certificación 2027",
+          "body": "Desde el 1 de enero de 2027, la tasa de certificación del IVBAM es de 0,035203 € por litro. Se aplica a los vinos, espumosos, aguardientes de vino y vinagres de vino enumerados en el aviso con DO Madeira, DO Madeirense o IG Terras Madeirenses."
+        },
+        "pt": {
+          "title": "Madeira · Taxa de certificação 2027",
+          "body": "A partir de 1 de janeiro de 2027, a taxa de certificação do IVBAM é de 0,035203 € por litro. Aplica-se aos vinhos, espumantes, aguardentes vínicas e vinagres de vinho enumerados no aviso com DO Madeira, DO Madeirense ou IG Terras Madeirenses."
+        },
+        "el": {
+          "title": "Μαδέρα · Τέλος πιστοποίησης 2027",
+          "body": "Από την 1η Ιανουαρίου 2027 το τέλος πιστοποίησης του IVBAM είναι 0,035203 € ανά λίτρο. Ισχύει για τους οίνους, αφρώδεις οίνους, τα αποστάγματα οίνου και τα ξίδια οίνου που απαριθμούνται στην ανακοίνωση με DO Madeira, DO Madeirense ή IG Terras Madeirenses."
+        }
+      },
+      "sources": [
+        {
+          "label": "JORAM · Aviso n.º 603/2026",
+          "url": "https://joram.madeira.gov.pt/joram/2serie/Ano%20de%202026/IISerie-210-2026-11-18.pdf#page=4"
         }
       ]
     }
